@@ -22,10 +22,7 @@ To assemble a Geneva wheel mechanism with its driving crank, pin, and supporting
 
 **Outcome:**
 
-https://drive.google.com/file/d/1qgBodLTo7X1FC1k6BUlH_E9m7vtQfu0k/view?usp=sharing
-
-
-<img width="1600" height="851" alt="WhatsApp Image 2026-12-09 at 4 35 59 PM (1)" src="https://github.com/user-attachments/assets/6006bdf6-19bd-45c0-8e88-69474b6e527a" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7e2e8ddb-883f-4b39-99c6-a21be3ae4e0b" />
 
 
 
